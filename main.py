@@ -1,3 +1,4 @@
+
 from datetime import datetime
 from collections import defaultdict
 from fastapi import FastAPI, Path, Query, HTTPException, status
@@ -160,3 +161,19 @@ def summary(db: Session = Depends(get_db)):
 #         return {"Error": "Item does not exists"}
 #     del inventory[item_id]
 #     return {"message":"Item deleted"}
+
+# This is a sample Python script.
+
+# Press Ctrl+F5 to execute it or replace it with your code.
+# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+
+
+def print_hi(name):
+    # Use a breakpoint in the code line below to debug your script.
+    print(f'Hi, {name}')  # Press F9 to toggle the breakpoint.
+
+
+# Press the green button in the gutter to run the script.
+if __name__ == '__main__':
+    print_hi('PyCharm')
+
